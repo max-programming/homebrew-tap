@@ -9,5 +9,6 @@ Personal Homebrew tap for macOS apps by [Usman S.](https://usmans.me).
 Know why your MacBook palm rest is hot — right from your menu bar.
 
 ```sh
-brew install --cask --no-quarantine max-programming/tap/coolrest
+brew install --cask max-programming/tap/coolrest
+xattr -cr /Applications/CoolRest.app
 ```

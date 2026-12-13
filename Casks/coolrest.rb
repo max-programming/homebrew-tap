@@ -13,7 +13,7 @@ cask "coolrest" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "CoolRest.app"
 
@@ -23,10 +23,7 @@ cask "coolrest" do
 
   caveats <<~EOS
     CoolRest is ad-hoc signed rather than Apple Developer notarized.
-    Install with --no-quarantine to avoid Gatekeeper's first-run prompt:
-      brew install --cask --no-quarantine max-programming/tap/coolrest
-
-    Or remove quarantine manually after installing:
+    Remove the macOS quarantine attribute once before opening:
       xattr -cr /Applications/CoolRest.app
   EOS
 end
