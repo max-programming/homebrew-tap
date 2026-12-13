@@ -1,6 +1,6 @@
 cask "coolrest" do
-  version "1.0.0"
-  sha256 "d34c4be698adc9e35984c43f3796cc1e864ba0178d3ee13a0d916ab42020b7f5"
+  version "1.0.1"
+  sha256 "ad3b73053d9cdf2fe5d0b55658c25d354df495da2faf1ddf84bd3a1ce3d9537d"
 
   url "https://github.com/max-programming/CoolRest/releases/download/v#{version}/CoolRest-#{version}-arm64.zip"
   name "CoolRest"
